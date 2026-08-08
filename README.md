@@ -1,1 +1,320 @@
-# -
+# -<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>يوم الشباب العالمي</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Tahoma, Arial, sans-serif;
+}
+
+body{
+    background:#080808;
+    color:#fff;
+    line-height:1.8;
+}
+
+/* الواجهة */
+.hero{
+    min-height:85vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:30px 20px;
+    background:
+    linear-gradient(rgba(0,0,0,.72),rgba(0,0,0,.85)),
+    url("https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    max-width:850px;
+}
+
+.logo{
+    font-size:70px;
+    margin-bottom:10px;
+}
+
+.hero h1{
+    font-size:clamp(38px,7vw,75px);
+    color:#d4af37;
+    margin-bottom:10px;
+}
+
+.hero h2{
+    font-size:25px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    color:#ddd;
+    font-size:18px;
+}
+
+.gold-line{
+    width:100px;
+    height:4px;
+    background:#d4af37;
+    margin:25px auto;
+    border-radius:20px;
+}
+
+/* المحتوى */
+.container{
+    width:92%;
+    max-width:950px;
+    margin:50px auto;
+}
+
+.card{
+    background:linear-gradient(145deg,#111,#181818);
+    border:1px solid #2c2c2c;
+    border-radius:25px;
+    padding:30px;
+    margin-bottom:30px;
+    box-shadow:0 10px 35px rgba(0,0,0,.4);
+}
+
+.card h2{
+    color:#d4af37;
+    margin-bottom:20px;
+    font-size:28px;
+}
+
+.article-image{
+    width:100%;
+    height:330px;
+    object-fit:cover;
+    border-radius:18px;
+    margin-bottom:20px;
+}
+
+.article-title{
+    font-size:24px;
+    margin-bottom:12px;
+}
+
+.article-text{
+    color:#ccc;
+    font-size:17px;
+}
+
+/* الفيديو */
+video{
+    width:100%;
+    max-height:500px;
+    border-radius:18px;
+    background:#000;
+}
+
+/* الأغنية */
+.music{
+    text-align:center;
+    padding:25px;
+    border-radius:20px;
+    background:#0d0d0d;
+}
+
+.music-icon{
+    font-size:65px;
+    margin-bottom:10px;
+}
+
+.music h3{
+    color:#d4af37;
+    margin-bottom:15px;
+}
+
+audio{
+    width:100%;
+}
+
+/* اقتباس */
+.quote{
+    text-align:center;
+    color:#d4af37;
+    font-size:24px;
+    font-weight:bold;
+    padding:20px;
+}
+
+/* الفوتر */
+footer{
+    text-align:center;
+    padding:35px 15px;
+    background:#050505;
+    color:#888;
+    border-top:1px solid #222;
+}
+
+footer span{
+    color:#d4af37;
+}
+
+/* الموبايل */
+@media(max-width:600px){
+
+    .hero{
+        min-height:75vh;
+    }
+
+    .logo{
+        font-size:55px;
+    }
+
+    .hero h1{
+        font-size:42px;
+    }
+
+    .hero h2{
+        font-size:20px;
+    }
+
+    .hero p{
+        font-size:15px;
+    }
+
+    .card{
+        padding:20px;
+    }
+
+    .article-image{
+        height:220px;
+    }
+
+    .card h2{
+        font-size:23px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- الواجهة الرئيسية -->
+<header class="hero">
+
+    <div class="hero-content">
+
+        <div class="logo">🌍</div>
+
+        <h1>يوم الشباب العالمي</h1>
+
+        <div class="gold-line"></div>
+
+        <h2>الشباب... طاقة الحاضر وصنّاع المستقبل</h2>
+
+        <p>
+            مساحة للاحتفاء بالشباب، أفكارهم، طموحاتهم،
+            ودورهم في بناء مستقبل أفضل.
+        </p>
+
+    </div>
+
+</header>
+
+
+<main class="container">
+
+    <!-- المقال -->
+    <section class="card">
+
+        <h2>📝 مقال اليوم</h2>
+
+        <img
+        class="article-image"
+        src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=80"
+        alt="الشباب">
+
+        <h3 class="article-title">
+            الشباب قوة المجتمع وصوت المستقبل
+        </h3>
+
+        <p class="article-text">
+            يمثل الشباب طاقة المجتمع وأمله في المستقبل، فهم يمتلكون
+            القدرة على الابتكار والتغيير وصناعة الأفكار الجديدة.
+            ويأتي يوم الشباب العالمي ليكون مناسبة للاحتفاء
+            بإنجازاتهم وتسليط الضوء على طموحاتهم وتطلعاتهم.
+            <br><br>
+            إن الاستثمار في الشباب وتعزيز قدراتهم ومنحهم الفرص
+            المناسبة للمشاركة في المجتمع هو استثمار حقيقي في
+            المستقبل، لأن الشباب ليسوا فقط قادة المستقبل،
+            بل هم شركاء أساسيون في صناعة الحاضر.
+        </p>
+
+    </section>
+
+
+    <!-- الفيديو -->
+    <section class="card">
+
+        <h2>🎥 فيديو الشباب</h2>
+
+        <video controls poster="">
+            <source src="video.mp4" type="video/mp4">
+            متصفحك لا يدعم تشغيل الفيديو.
+        </video>
+
+        <p style="color:#999;margin-top:12px;text-align:center;">
+            فيديو خاص بيوم الشباب العالمي
+        </p>
+
+    </section>
+
+
+    <!-- الأغنية -->
+    <section class="card">
+
+        <h2>🎵 الأغنية</h2>
+
+        <div class="music">
+
+            <div class="music-icon">🎧</div>
+
+            <h3>أغنية الشباب</h3>
+
+            <p style="color:#aaa;">
+                استمع إلى الأغنية الخاصة بالفعالية
+            </p>
+
+            <audio controls>
+                <source src="song.mp3" type="audio/mpeg">
+                متصفحك لا يدعم تشغيل الصوت.
+            </audio>
+
+        </div>
+
+    </section>
+
+
+    <!-- اقتباس -->
+    <section class="card">
+
+        <div class="quote">
+            "الشباب ليسوا المستقبل فقط... الشباب هم الحاضر وصنّاع التغيير."
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer>
+
+    © 2026 <span>يوم الشباب العالمي</span>
+    <br>
+    جميع الحقوق محفوظة
+
+</footer>
+
+</body>
+</html>
